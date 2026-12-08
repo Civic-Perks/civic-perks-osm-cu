@@ -79,7 +79,221 @@ The cities and towns this repository names — **33 cities**, **243 towns** and 
 | Buenaventura | town | 20.8631 | -76.6385 |
 | Buey Arriba | town | 20.1729 | -76.7580 |
 | Báez | town | 22.2169 | -79.7562 |
-
-The other 216 towns are in the same files, in name order within their part.
+| Báguanos | town | 20.7521 | -76.0260 |
+| Cabaiguán | town | 22.0796 | -79.4996 |
+| Cabañas | town | 22.9790 | -82.9225 |
+| Cabezas | town | 22.8426 | -81.6793 |
+| Cacocum | town | 20.7400 | -76.3257 |
+| Caimanera | town | 19.9911 | -75.1507 |
+| Caimito | town | 22.9516 | -82.5938 |
+| Calabazar de Sagua | town | 22.6461 | -79.8966 |
+| Calimete | town | 22.5357 | -80.9055 |
+| Calixto | town | 20.9220 | -76.8674 |
+| Camajuaní | town | 22.4682 | -79.7239 |
+| Camalote | town | 21.3726 | -77.1476 |
+| Campechuela | town | 20.2354 | -77.2822 |
+| Campo Florido | town | 23.1191 | -82.1265 |
+| Candelaria | town | 22.7410 | -82.9576 |
+| Carlos Rojas | town | 22.8626 | -81.1891 |
+| Cartagena | town | 22.4261 | -80.4587 |
+| Cascajal | town | 22.6682 | -80.5291 |
+| Cascorro | town | 21.1961 | -77.4545 |
+| Casilda | town | 21.7604 | -79.9905 |
+| Castillo de Jagua | town | 22.0651 | -80.4641 |
+| Catalina de Güines | town | 22.9265 | -81.9797 |
+| Cauto Cristo | town | 20.5563 | -76.4741 |
+| Cayo Coco | town | 22.5078 | -78.3670 |
+| Cayo Cruz | town | 22.2362 | -77.8218 |
+| Cayo Guillermo | town | 22.5964 | -78.6617 |
+| Cayo Largo del Sur | town | 21.6247 | -81.5640 |
+| Cayo Mambí | town | 20.6650 | -75.2659 |
+| Cayo Paredón Grande | town | 22.4753 | -78.1613 |
+| Cayo Santa María | town | 22.6537 | -79.0511 |
+| Ceballos | town | 21.9519 | -78.7401 |
+| Chambas | town | 22.1940 | -78.9111 |
+| Chivirico | town | 19.9700 | -76.4071 |
+| Ciego Montero | town | 22.3414 | -80.4018 |
+| Cifuentes | town | 22.6445 | -80.0465 |
+| Ciro Redondo | town | 22.0141 | -78.7050 |
+| Colombia | town | 20.9842 | -77.4252 |
+| Comunidad Turiguanó | town | 22.2716 | -78.5453 |
+| Consolación del Sur | town | 22.5040 | -83.5155 |
+| Corralillo | town | 22.9819 | -80.5856 |
+| Cotorro | town | 23.0446 | -82.2690 |
+| Covadonga | town | 22.2695 | -80.8682 |
+| Cristino Naranjo | town | 20.7498 | -76.3826 |
+| Cruce de los Baños | town | 20.1536 | -76.2563 |
+| Cruces | town | 22.3429 | -80.2728 |
+| Cueto | town | 20.6455 | -75.9366 |
+| Cumanayagua | town | 22.1494 | -80.2021 |
+| Céspedes | town | 21.5766 | -78.2784 |
+| Delicias | town | 21.1731 | -76.5585 |
+| Dos Caminos | town | 20.1851 | -75.7885 |
+| El Caney | town | 20.0562 | -75.7717 |
+| El Cobre | town | 20.0479 | -75.9455 |
+| El Cristo | town | 20.1142 | -75.7501 |
+| El Salvador | town | 20.2190 | -75.2321 |
+| Encrucijada | town | 22.6194 | -79.8667 |
+| Entronque de Herradura | town | 22.5750 | -83.4556 |
+| Esmeralda | town | 21.8513 | -78.1155 |
+| Esperanza | town | 22.4452 | -80.0969 |
+| Falla | town | 22.1713 | -78.7853 |
+| Florencia | town | 22.1464 | -78.9741 |
+| Fomento | town | 22.1036 | -79.7194 |
+| Gaspar | town | 21.7369 | -78.5460 |
+| Gibara | town | 21.1101 | -76.1273 |
+| Guanabacoa | town | 23.1255 | -82.3049 |
+| Guanabo | town | 23.1692 | -82.1409 |
+| Guanajay | town | 22.9266 | -82.6887 |
+| Guane | town | 22.2020 | -84.0829 |
+| Guardalavaca | town | 21.1181 | -75.8350 |
+| Guaro | town | 20.6714 | -75.7768 |
+| Guasimal | town | 21.7401 | -79.4637 |
+| Guatemala | town | 20.7580 | -75.6516 |
+| Guayos | town | 22.0506 | -79.4611 |
+| Guisa | town | 20.2555 | -76.5392 |
+| Guáimaro | town | 21.0542 | -77.3491 |
+| Güira de Melena | town | 22.7933 | -82.5073 |
+| Herradura | town | 22.5159 | -83.4144 |
+| Imías | town | 20.0699 | -74.6325 |
+| Isabel Rubio | town | 22.1647 | -84.0977 |
+| Jagüey Grande | town | 22.5268 | -81.1287 |
+| Jamaica | town | 20.1921 | -75.1440 |
+| Jaronú | town | 21.8235 | -77.9565 |
+| Jaruco | town | 23.0432 | -82.0084 |
+| Jatibonico | town | 21.9422 | -79.1714 |
+| Jesús Menéndez | town | 21.1608 | -76.4779 |
+| Jicotea | town | 21.8827 | -78.8617 |
+| Jiguaní | town | 20.3701 | -76.4272 |
+| Jimaguayú | town | 21.2424 | -77.8266 |
+| Jobabo | town | 20.9065 | -77.2874 |
+| Jovellanos | town | 22.8052 | -81.1968 |
+| Juan Gualberto Gómez | town | 22.8623 | -81.5502 |
+| La Coloma | town | 22.2424 | -83.5722 |
+| La Fe | town | 21.7437 | -82.7557 |
+| La Jagua | town | 20.9056 | -77.9171 |
+| La Maya | town | 20.1684 | -75.6476 |
+| La Máquina | town | 20.1911 | -74.2269 |
+| La Palma | town | 22.7481 | -83.5546 |
+| La Salud | town | 22.8732 | -82.4219 |
+| La Sierpe | town | 21.7729 | -79.2698 |
+| Lajas | town | 22.4157 | -80.2943 |
+| Las Cañas | town | 22.8055 | -82.7092 |
+| Limonar | town | 22.9534 | -81.4109 |
+| Los Arabos | town | 22.7300 | -80.7213 |
+| Los Palacios | town | 22.5854 | -83.2481 |
+| Los Reynaldos | town | 20.1854 | -75.4904 |
+| Lugareño | town | 21.5494 | -77.4709 |
+| López Peña | town | 22.6307 | -83.1693 |
+| Mabay | town | 20.3468 | -76.7770 |
+| Maceo | town | 20.7487 | -76.4970 |
+| Madruga | town | 22.9099 | -81.8564 |
+| Majagua | town | 21.9140 | -79.0014 |
+| Majibacoa | town | 20.9029 | -76.7795 |
+| Manacas | town | 22.6003 | -80.3371 |
+| Managua | town | 22.9732 | -82.2899 |
+| Manatí | town | 21.3139 | -76.9372 |
+| Mangos de Baraguá | town | 20.4633 | -75.9703 |
+| Manguito | town | 22.5870 | -80.9142 |
+| Manicaragua | town | 22.1502 | -79.9767 |
+| Mantua | town | 22.2908 | -84.2819 |
+| Manuel Lazo | town | 21.9832 | -84.2175 |
+| Manuel Tames | town | 20.1784 | -75.0560 |
+| Marcané | town | 20.5674 | -75.9441 |
+| Mariel | town | 22.9891 | -82.7544 |
+| Martí | town | 22.9451 | -80.9168 |
+| Mataguá | town | 22.2371 | -79.9998 |
+| Mayajigua | town | 22.2452 | -79.0724 |
+| Mayarí | town | 20.6552 | -75.6763 |
+| Mayarí Arriba | town | 20.4153 | -75.5334 |
+| Media Luna | town | 20.1473 | -77.4358 |
+| Melena del Sur | town | 22.7879 | -82.1514 |
+| Mella | town | 20.3662 | -75.9091 |
+| Meneses | town | 22.2561 | -79.2619 |
+| Minas | town | 21.4861 | -77.6110 |
+| Minas de Matahambre | town | 22.5891 | -83.9424 |
+| Mir | town | 20.7815 | -76.6348 |
+| Máximo Gómez | town | 22.3850 | -78.7802 |
+| Máximo Gómez | town | 22.9016 | -81.0323 |
+| Najasa | town | 21.0735 | -77.7462 |
+| Nicaro - Levisa | town | 20.6648 | -75.5418 |
+| Niceto Pérez | town | 20.1169 | -75.3281 |
+| Niquero | town | 20.0477 | -77.5843 |
+| Nueva Paz | town | 22.7623 | -81.7563 |
+| Palenque de Yateras | town | 20.3644 | -74.9698 |
+| Palmarito de Cauto | town | 20.3209 | -75.9193 |
+| Palmira | town | 22.2415 | -80.3931 |
+| Palos | town | 22.7950 | -81.7429 |
+| Paso Quemado | town | 22.5794 | -83.3075 |
+| Pedro Ballester | town | 21.9220 | -78.3197 |
+| Pedro Betancourt | town | 22.7264 | -81.2926 |
+| Perico | town | 22.7703 | -81.0188 |
+| Pilotos | town | 22.5324 | -83.6145 |
+| Pilón | town | 19.9032 | -77.3269 |
+| Placetas | town | 22.3141 | -79.6534 |
+| Playa Baracoa | town | 23.0496 | -82.5734 |
+| Playa Guardalavaca | town | 21.1162 | -75.8456 |
+| Playa Larga | town | 22.2850 | -81.2042 |
+| Playa Santa Lucía | town | 21.5563 | -77.0430 |
+| Primero de Enero | town | 21.9454 | -78.4294 |
+| Puerto Esperanza | town | 22.7715 | -83.7315 |
+| Punta Alegre | town | 22.3797 | -78.8204 |
+| Punta Brava | town | 23.0173 | -82.4982 |
+| Quemado de Güines | town | 22.7874 | -80.2530 |
+| Quiebrahacha | town | 22.9705 | -82.8185 |
+| Quivicán | town | 22.8232 | -82.3553 |
+| Rafael Freyre | town | 21.0323 | -75.9958 |
+| Rancho Veloz | town | 22.8804 | -80.3911 |
+| Ranchuelo | town | 22.3752 | -80.1491 |
+| Regla | town | 23.1269 | -82.3322 |
+| Remedios | town | 22.4950 | -79.5449 |
+| Rodas | town | 22.3378 | -80.5548 |
+| Río Cauto | town | 20.5592 | -76.9165 |
+| Sagua de Tánamo | town | 20.5838 | -75.2402 |
+| San Andrés | town | 20.9769 | -76.4407 |
+| San Antonio de las Vegas | town | 22.8528 | -82.2574 |
+| San Antonio de los Baños | town | 22.8889 | -82.5045 |
+| San Antonio del Sur | town | 20.0573 | -74.8091 |
+| San Cristóbal | town | 22.7155 | -83.0453 |
+| San Diego de los Baños | town | 22.6457 | -83.3711 |
+| San Diego del Valle | town | 22.5486 | -80.0969 |
+| San Fernando de Camarones | town | 22.2470 | -80.2956 |
+| San Germán | town | 20.5983 | -76.1347 |
+| San José de los Ramos | town | 22.7997 | -80.7724 |
+| San Juan de los Yeras | town | 22.3329 | -80.1056 |
+| San Juan y Martínez | town | 22.2819 | -83.8379 |
+| San Luis | town | 20.1868 | -75.8507 |
+| San Luis | town | 22.2782 | -83.7610 |
+| San Nicolás | town | 22.7849 | -81.9171 |
+| Sandino | town | 22.0796 | -84.2033 |
+| Santa Cruz de los Pinos | town | 22.6828 | -83.1217 |
+| Santa Cruz del Norte | town | 23.1534 | -81.9226 |
+| Santa Cruz del Sur | town | 20.7160 | -77.9960 |
+| Santa Lucía | town | 22.6667 | -83.9668 |
+| Santa Marta | town | 23.1227 | -81.2906 |
+| Santa Rita | town | 20.3331 | -76.4802 |
+| Santiago de las Vegas | town | 22.9688 | -82.3876 |
+| Santo Domingo | town | 22.5849 | -80.2417 |
+| Senado | town | 21.5470 | -77.5971 |
+| Sibanicú | town | 21.2349 | -77.5243 |
+| Sola | town | 21.6747 | -77.6807 |
+| Surgidero de Batabanó | town | 22.6863 | -82.2947 |
+| Tacajó | town | 20.8470 | -75.9443 |
+| Taguasco | town | 22.0024 | -79.2630 |
+| Tamarindo | town | 22.1174 | -78.9092 |
+| Torriente | town | 22.5890 | -81.2426 |
+| Unión de Reyes | town | 22.7964 | -81.5381 |
+| Vado del Yeso | town | 20.6685 | -76.8861 |
+| Veguitas | town | 20.3127 | -76.9054 |
+| Velasco | town | 21.0852 | -76.3487 |
+| Venezuela | town | 21.7394 | -78.7956 |
+| Vertientes | town | 21.2586 | -78.1499 |
+| Viñales | town | 22.6165 | -83.7090 |
+| Vueltas | town | 22.5162 | -79.7013 |
+| Vázquez | town | 21.1400 | -76.7301 |
+| Yaguajay | town | 22.3263 | -79.2356 |
+| Yara | town | 20.2718 | -76.9537 |
+| Zaza del Medio | town | 21.9953 | -79.3687 |
+| Zulueta | town | 22.3672 | -79.5706 |
 
 Every settlement this country has — down to the hamlets and the neighbourhoods — is in `cities/`, one row per place, the same `[id, lat, lon, name, kind]` shape as `places/`.
