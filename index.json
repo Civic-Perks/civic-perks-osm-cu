@@ -4,56 +4,105 @@
   "iso": "CU",
   "name": "Cuba"
  },
- "at": "2026-12-05T11:48:22Z",
+ "at": "2026-12-23T08:26:12Z",
  "source": "OpenStreetMap, Geofabrik extract",
  "license": "ODbL-1.0",
  "attribution": "\u00a9 OpenStreetMap contributors",
- "count": 51270,
+ "count": 103022,
  "parts": [
   {
    "file": "places/part-0001.json",
-   "count": 11067,
-   "bytes": 899807
+   "count": 12060,
+   "bytes": 899799,
+   "south": 19.8401,
+   "north": 20.6448
   },
   {
    "file": "places/part-0002.json",
-   "count": 11100,
-   "bytes": 899769
+   "count": 12064,
+   "bytes": 899758,
+   "south": 20.6447,
+   "north": 21.2587
   },
   {
    "file": "places/part-0003.json",
-   "count": 11123,
-   "bytes": 899786
+   "count": 11833,
+   "bytes": 899751,
+   "south": 21.2586,
+   "north": 21.8408
   },
   {
    "file": "places/part-0004.json",
-   "count": 11108,
-   "bytes": 899719
+   "count": 12238,
+   "bytes": 899737,
+   "south": 21.8407,
+   "north": 22.4003
   },
   {
    "file": "places/part-0005.json",
-   "count": 6872,
-   "bytes": 548019
+   "count": 12279,
+   "bytes": 899792,
+   "south": 22.4002,
+   "north": 22.7819
+  },
+  {
+   "file": "places/part-0006.json",
+   "count": 12180,
+   "bytes": 899744,
+   "south": 22.7819,
+   "north": 23.036
+  },
+  {
+   "file": "places/part-0007.json",
+   "count": 11781,
+   "bytes": 899731,
+   "south": 23.0359,
+   "north": 23.104
+  },
+  {
+   "file": "places/part-0008.json",
+   "count": 11745,
+   "bytes": 899722,
+   "south": 23.1039,
+   "north": 23.1391
+  },
+  {
+   "file": "places/part-0009.json",
+   "count": 6842,
+   "bytes": 511467,
+   "south": 23.139,
+   "north": 23.9239
   }
  ],
- "bytes": 4147100,
+ "bytes": 7709501,
  "maxBytesPerPart": 900000,
  "row": "[id, lat, lon, name, kind]",
  "cities": {
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot",
   "count": 8988,
   "parts": [
    {
     "file": "cities/part-0001.json",
     "count": 8988,
-    "bytes": 627753
+    "bytes": 627767,
+    "south": 19.8404,
+    "north": 23.1778
    }
   ],
-  "bytes": 627753,
-  "row": "[id, lat, lon, name, kind]",
-  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot"
+  "bytes": 627767
+ },
+ "transport": {
+  "schema": "civic-perks.osm-transport/country/1",
+  "at": "2026-12-23T08:26:12Z",
+  "count": 12178,
+  "routes": 779,
+  "parts": 2,
+  "routeParts": 1,
+  "index": "transport/index.json"
  },
  "repository": "civic-perks-osm-cu",
  "repositoryOf": 1,
  "repositoryIndex": 1,
- "cells": 4957
+ "cells": 10786
 }

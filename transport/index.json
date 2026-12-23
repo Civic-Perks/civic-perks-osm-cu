@@ -1,0 +1,43 @@
+{
+ "schema": "civic-perks.osm-transport/country/1",
+ "country": {
+  "iso": "CU",
+  "name": "Cuba"
+ },
+ "at": "2026-12-23T08:26:12Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 12178,
+ "parts": [
+  {
+   "file": "transport/stops/part-0001.json",
+   "count": 8357,
+   "bytes": 899777,
+   "south": 19.8798,
+   "north": 23.0659
+  },
+  {
+   "file": "transport/stops/part-0002.json",
+   "count": 3821,
+   "bytes": 523409,
+   "south": 23.0658,
+   "north": 23.2005
+  }
+ ],
+ "bytes": 1423186,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind, mode, routeIds[]]",
+ "routes": {
+  "count": 779,
+  "parts": [
+   {
+    "file": "transport/routes/part-0001.json",
+    "count": 779,
+    "bytes": 405241
+   }
+  ],
+  "bytes": 405241,
+  "row": "[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]"
+ }
+}

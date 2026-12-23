@@ -4,8 +4,9 @@ The named places and the cities of **Cuba** (CU), cut so
 a map can read one part at a time. Every row is `[id, lat, lon, name, kind]`: the OSM id,
 the point, the name and the tag pair that draws it.
 
-- 51,270 places in 5 part(s) of this repository
+- 103,022 places in 9 part(s) of this repository
 - 8,988 cities, towns, villages and hamlets in 1 file(s) under `cities/`
+- 12,178 transport stops and 779 route relations under `transport/` (stops `[id, lat, lon, name, kind, mode, routeIds[]]`; routes `[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]`)
 - source: OpenStreetMap, Geofabrik extract
 - licence: ODbL-1.0 — data © OpenStreetMap contributors
 
@@ -64,8 +65,8 @@ The cities and towns this repository names — **33 cities**, **243 towns** and 
 | Amarillas | town | 22.4768 | -80.9120 |
 | Bahía Honda | town | 22.9034 | -83.1618 |
 | Baire | town | 20.3100 | -76.3379 |
-| Banes | town | 20.9613 | -75.7111 |
-| Banes | town | 20.9627 | -75.7309 |
+| Banes | town | 20.9608 | -75.7127 |
+| Banes | town | 20.9618 | -75.7288 |
 | Baraguá | town | 21.6923 | -78.6327 |
 | Bartle | town | 21.0518 | -77.1237 |
 | Bartolomé Masó | town | 20.1677 | -76.9449 |
@@ -232,7 +233,7 @@ The cities and towns this repository names — **33 cities**, **243 towns** and 
 | Pilón | town | 19.9032 | -77.3269 |
 | Placetas | town | 22.3141 | -79.6534 |
 | Playa Baracoa | town | 23.0496 | -82.5734 |
-| Playa Guardalavaca | town | 21.1162 | -75.8456 |
+| Playa Guardalavaca | town | 21.1138 | -75.8435 |
 | Playa Larga | town | 22.2850 | -81.2042 |
 | Playa Santa Lucía | town | 21.5563 | -77.0430 |
 | Primero de Enero | town | 21.9454 | -78.4294 |
